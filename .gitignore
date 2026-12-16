@@ -1,0 +1,11 @@
+# tools
+.venv/
+node_modules/
+.appium/
+__pycache__/
+# personal: signing details, logs, screenshots of your memories
+my_settings.json
+*.csv
+*.log
+shots/
+inspect/

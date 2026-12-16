@@ -1,0 +1,8 @@
+{
+  "name": "snapchat-downloader-appium",
+  "private": true,
+  "description": "Appium server for snap_save.py",
+  "dependencies": {
+    "appium": "3.9.1"
+  }
+}

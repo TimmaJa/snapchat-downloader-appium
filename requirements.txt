@@ -1,0 +1,2 @@
+Appium-Python-Client==6.7.6
+dateparser==1.5.1
